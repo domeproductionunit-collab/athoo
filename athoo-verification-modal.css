@@ -1,0 +1,9 @@
+/* Athoo V62 verification popup: scoped visual support. */
+.athoo-verify-overlay[hidden]{display:none!important}
+.athoo-verify-overlay{overscroll-behavior:contain}
+.athoo-verify-card{box-sizing:border-box}
+@media(max-width:480px){.athoo-verify-overlay{padding:12px}.athoo-verify-card{border-radius:20px;padding:28px 20px}}
+
+.athoo-resend-policy{font-size:12px!important;line-height:1.55!important;color:#58677b!important;margin:8px 0 0!important;text-align:center}
+.athoo-verify-action:disabled{cursor:not-allowed;opacity:.72}
+@media(max-width:480px){.athoo-resend-policy{font-size:11px!important}}

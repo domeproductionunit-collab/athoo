@@ -1,0 +1,9 @@
+/* Athoo V45: real app screenshots retain their original geometry and legibility. */
+.v9-gallery-section .v9-phone{aspect-ratio:526/1199!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important;border-radius:34px!important;contain:paint}
+.v9-gallery-section .v9-phone img{width:100%!important;height:100%!important;position:absolute!important;inset:0!important;display:block!important;object-fit:contain!important;object-position:center top!important;background:#101827!important;border-radius:24px!important;transform:none!important}
+.v9-gallery-section .v9-phone-scene{overflow:visible!important;min-width:0!important}
+.v9-gallery-section .v9-phone-wrap{min-width:0!important;overflow:visible!important}
+@media(max-width:600px){.v9-gallery-section .v9-phone{width:min(220px,57vw)!important;border-radius:29px!important}.v9-gallery-section .v9-phone img{border-radius:21px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important;transition:none!important}.v9-phone,.v9-phone-scene,.hero-photograph,.reveal,.ring,.orbit{animation:none!important;transition:none!important}}
+/* Ensure keyboard focus stays visible on branded surfaces. */
+:where(a,button,input,select,textarea,summary):focus-visible{outline:3px solid #f3af3c!important;outline-offset:3px!important}

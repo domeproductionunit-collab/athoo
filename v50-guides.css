@@ -1,0 +1,31 @@
+/* ATHOO V48: compact editorial guides, reusing the approved site design. */
+.guide-hero{padding:clamp(125px,13vw,180px) 0 56px;background:linear-gradient(125deg,#f8eee2,#fffaf4 56%,#ebf4f6);border-bottom:1px solid #ecdfd1}
+.guide-hero .wrap{max-width:1060px}.guide-eyebrow{font-size:11px;font-weight:800;letter-spacing:.16em;color:#945a2f;text-transform:uppercase}
+.guide-hero h1{font-size:clamp(38px,5.6vw,66px);line-height:1.11;max-width:900px;letter-spacing:-.055em;color:#292420;margin:14px 0 18px}
+.guide-hero p{max-width:730px;color:#61574b;line-height:1.77;font-size:clamp(16px,1.5vw,19px)}
+.guide-main{background:#fffcf8;padding:clamp(38px,6vw,75px) 0 75px}.guide-grid{display:grid;grid-template-columns:minmax(0,740px) minmax(220px,1fr);gap:clamp(20px,5vw,60px);align-items:start}
+.guide-copy h2{font-size:clamp(22px,3vw,30px);line-height:1.25;color:#27211d;margin:34px 0 12px;letter-spacing:-.025em}
+.guide-copy h2:first-child{margin-top:0}.guide-copy p,.guide-copy li{font-size:16px;color:#514940;line-height:1.82;margin:0 0 15px}
+.guide-copy ul{padding-left:21px;margin:10px 0 20px}.guide-copy a{color:#955224;text-decoration:underline;text-underline-offset:3px}
+.guide-aside{border:1px solid #e9ddce;border-radius:18px;padding:20px;background:#fff;position:sticky;top:105px}
+.guide-aside strong{display:block;font-size:17px;color:#27211d;margin-bottom:11px}
+.guide-aside p{font-size:13px;line-height:1.65;color:#62584e}.guide-aside a{display:block;border-radius:12px;background:#24211f;color:white;text-decoration:none;padding:12px 15px;text-align:center;font-size:13px;font-weight:800;margin:15px 0}
+.guide-breadcrumb{display:flex;flex-wrap:wrap;gap:9px;font-size:12px;color:#716456}.guide-breadcrumb a{color:#8f542f;text-decoration:underline}
+.guide-faq{padding:18px 22px;background:#fff6ec;border:1px solid #e9d8c7;border-radius:16px;margin:16px 0}.guide-faq h3{font-size:18px;line-height:1.4;margin:0 0 7px;color:#2d241e}.guide-faq p{margin:0}
+.guide-related{border-top:1px solid #e6ddd1;padding-top:28px;margin-top:30px}.guide-related a{display:inline-flex;gap:4px;align-items:center;color:#9d602f;font-weight:750;margin:7px 16px 7px 0;font-size:14px}
+.guide-disclosure{font-size:13px!important;background:#f6eee4;padding:15px;border-radius:13px;border-left:3px solid #ae7748;color:#554c44!important;margin-top:25px!important}
+@media(max-width:780px){.guide-grid{grid-template-columns:1fr}.guide-aside{position:static}.guide-hero{padding-top:120px}.guide-copy p,.guide-copy li{font-size:15px}.guide-hero h1{font-size:clamp(34px,8vw,48px)}}
+@media(prefers-reduced-motion:reduce){.guide-main *{scroll-behavior:auto!important}}
+
+/* Athoo V50: actual service cover image in each guide header */
+.guide-hero--visual{padding-bottom:clamp(38px,5vw,64px)}
+.guide-hero--visual .wrap{max-width:1160px}
+.guide-hero__layout{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,0.85fr);align-items:center;gap:clamp(24px,4vw,62px);margin-top:19px}
+.guide-hero__copy{min-width:0}
+.guide-hero--visual h1{font-size:clamp(36px,4.4vw,59px);max-width:680px;margin:12px 0 18px}
+.guide-hero--visual .guide-hero__copy>p:last-child{max-width:650px;margin:0}
+.guide-hero__visual{margin:0;overflow:hidden;border-radius:clamp(16px,2vw,26px);border:1px solid #e8dccd;background:#eae3d7;box-shadow:0 22px 54px rgba(37,29,18,.12);aspect-ratio:4/3;min-width:0;isolation:isolate}
+.guide-hero__image{display:block;width:100%;height:100%;max-width:none;object-fit:cover;object-position:center center;transform:none!important;filter:none!important}
+@media(max-width:780px){.guide-hero__layout{grid-template-columns:minmax(0,1fr);gap:23px;margin-top:15px}.guide-hero--visual h1{font-size:clamp(33px,8vw,46px)}.guide-hero__visual{aspect-ratio:16/10;max-height:330px;border-radius:18px}.guide-hero--visual{padding-bottom:35px}}
+@media(max-width:440px){.guide-hero__visual{aspect-ratio:4/3;max-height:290px}}
+@media(prefers-reduced-motion:reduce){.guide-hero__visual,.guide-hero__image{animation:none!important;transition:none!important}}
