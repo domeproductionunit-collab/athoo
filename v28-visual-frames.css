@@ -1,0 +1,28 @@
+/* V28 — phone and visual-frame geometry; deliberate sizes, no screenshot cropping */
+.v9-gallery-section{padding-block:clamp(58px,7vw,100px)!important;overflow:clip!important}
+.v9-gallery,.balanced-gallery .v9-gallery{grid-template-columns:minmax(0,1fr) minmax(300px,.87fr)!important;gap:clamp(24px,4vw,64px)!important;align-items:center!important;min-height:0!important}
+.v9-gallery-left{min-width:0;max-width:625px!important}
+.v9-stage-tab{min-height:55px!important}
+.v9-phone-wrap{width:100%!important;max-width:none!important;min-width:0!important;display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important}
+.v9-phone-scene{box-sizing:border-box!important;width:min(100%,470px)!important;max-width:470px!important;max-height:none!important;min-height:0!important;padding:24px 38px!important;display:flex!important;justify-content:center!important;align-items:center!important;position:relative!important;overflow:visible!important;perspective:1000px}
+/* Real screenshots are 526 by 1199; show the whole screen in a clipped viewport. */
+.v9-phone{position:relative!important;box-sizing:border-box!important;flex:0 0 auto!important;width:clamp(210px,20vw,292px)!important;max-width:calc(100vw - 82px)!important;height:auto!important;max-height:none!important;aspect-ratio:526/1199!important;padding:6px!important;border:5px solid #24201e!important;border-radius:clamp(26px,3vw,38px)!important;background:#121922!important;overflow:hidden!important;isolation:isolate!important;display:block!important;transform:none!important;box-shadow:0 32px 65px rgba(36,31,28,.2),0 10px 20px rgba(36,31,28,.09)!important;transition:transform .7s cubic-bezier(.22,1,.36,1),box-shadow .7s ease!important}
+.v9-phone>img{box-sizing:border-box!important;display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:fill!important;object-position:center!important;border:0!important;border-radius:clamp(17px,2vw,27px)!important;overflow:hidden!important;clip-path:inset(0 round clamp(17px,2vw,27px))!important;transform:none!important;filter:none!important;transition:opacity .3s ease,filter .36s ease!important;background:#0b1423!important}
+.v9-phone.is-swapping>img{opacity:.18!important;filter:blur(5px)!important}
+.v9-phone-scene::before{content:'APP SCREEN TOUR';display:block!important;position:absolute;right:3%;top:15%;font:700 10px/1.4 system-ui,sans-serif;letter-spacing:.17em;color:#a07c5d;writing-mode:vertical-rl;opacity:.7;pointer-events:none}
+.v9-phone-scene::after{content:''!important;display:block!important;position:absolute!important;inset:15% 6% 11%!important;border:1px solid rgba(175,136,97,.13)!important;border-radius:50%!important;background:radial-gradient(circle,rgba(244,222,188,.26),transparent 68%)!important;z-index:-1!important;filter:none!important;pointer-events:none}
+@media (hover:hover) and (pointer:fine){.v9-phone-scene:hover .v9-phone{transform:translateY(-7px)!important;box-shadow:0 39px 75px rgba(36,31,28,.23)!important}}
+.v9-phone-controls{margin:6px auto 0!important;position:relative;z-index:2}
+.v9-current-caption{max-width:560px!important}
+.v9-gallery-section .v9-section-heading{margin-bottom:clamp(24px,4vw,42px)!important}
+.v9-mini-story{padding-block:18px!important}
+/* Other device previews: make each inner screen its own clipping boundary. */
+.device,.experience-phone,.hero-phone{box-sizing:border-box!important;isolation:isolate!important}
+.device-screen,.experience-phone .device-screen{overflow:hidden!important;isolation:isolate!important;border-radius:inherit}
+.device-screen img,.experience-phone .device-screen img{max-width:100%;height:auto}
+/* Card visuals and service photography follow a consistent no-overflow frame. */
+.service-photo,.premium-service-card .service-photo,.v9-editorial-image,.curated-media,.hero-photo-shell,.story-photo{overflow:hidden!important;isolation:isolate!important}
+.service-photo img,.premium-service-card .service-photo img,.v9-editorial-image img,.curated-media img,.hero-photo-shell img,.story-photo img{display:block;max-width:100%}
+@media(max-width:900px){.v9-gallery,.balanced-gallery .v9-gallery{grid-template-columns:1fr!important;gap:24px!important}.v9-gallery-left{max-width:640px!important;width:100%!important;margin:auto}.v9-phone-scene{padding:20px!important}.v9-phone{width:clamp(210px,38vw,280px)!important}.v9-story-grid{margin-top:25px!important}}
+@media(max-width:600px){.v9-gallery-section{padding-block:55px!important}.v9-phone{width:min(67vw,255px)!important;max-width:calc(100vw - 64px)!important}.v9-phone-scene{padding:12px!important}.v9-phone-scene::before{display:none!important}.v9-phone-controls{margin:8px auto 0!important}.v9-stage-tab{min-height:52px!important}.v9-story-grid{gap:7px!important}.v9-mini-story{padding:12px 6px!important}}
+@media(prefers-reduced-motion:reduce){.v9-phone,.v9-phone>img{transition:none!important}}

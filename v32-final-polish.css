@@ -1,0 +1,44 @@
+/* V32 final polish — nonblocking transitions and visual balance */
+:root{--v32-ease:cubic-bezier(.22,1,.36,1)}
+html{scroll-padding-top:96px}
+body,html{overflow-x:clip;max-width:100%}
+/* Size phone to its actual screenshot geometry and keep its rounded corners inside the bezel */
+.v9-phone-scene{overflow:visible!important;perspective:none!important;transform-style:flat!important}
+.v9-phone{position:relative;overflow:hidden!important;isolation:isolate;transform:none!important;aspect-ratio:9/19!important;height:auto!important;max-height:520px!important;border-radius:clamp(25px,3vw,35px)!important;border:8px solid #24211f!important;box-shadow:0 18px 52px rgba(28,24,23,.16)!important;flex:none}
+.v9-phone img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center top!important;border-radius:inherit!important;transition:opacity .22s ease,transform .32s var(--v32-ease)!important}
+.v9-phone-scene:hover,.v9-phone:hover{transform:none!important}
+.v9-phone-wrap{min-width:0}
+.v31-gallery-support{max-width:380px;width:100%;margin-inline:auto}
+/* Distinct meaningful phone context without fake statistics */
+.v29-stage-note{max-width:380px}
+/* Enter and hover use cheap compositor-friendly properties only */
+@media(prefers-reduced-motion:no-preference){
+ .v9-stage-tab{transition:background-color .23s ease,border-color .23s ease,box-shadow .28s ease,transform .3s var(--v32-ease)!important}
+ .v9-stage-tab:hover{transform:translateX(3px)!important}
+ .v9-phone.is-swapping img{opacity:.22;transform:scale(.99)}
+ .curated-media img{transition:transform .65s var(--v32-ease)!important}
+ .curated-media:hover img{transform:scale(1.025)!important}
+ .athoo-contact-socials a:hover{transform:translateY(-3px)}
+}
+@media(max-width:900px){
+ .balanced-gallery .v9-gallery{display:flex!important;flex-direction:column!important;gap:14px!important}
+ .balanced-gallery .v9-gallery-left{display:contents}
+ .balanced-gallery .v9-tabs{order:1;width:100%;gap:7px}
+ .balanced-gallery .v9-phone-wrap{order:2!important;margin-top:0;max-width:100%;gap:10px}
+ .balanced-gallery .v9-current-caption{order:3;margin:0!important;padding:0 4px 6px!important;min-height:0!important}
+ .v9-phone-scene{width:min(100%,290px)!important;min-height:0!important;padding:8px 7px 4px!important;overflow:visible!important}
+ .v9-phone{width:min(212px,58vw)!important;max-height:430px!important}
+ .v9-phone-controls{gap:19px!important;margin-top:0}
+ .v31-gallery-support{max-width:420px;padding:12px 14px}
+ .v31-gallery-support ul{gap:3px}
+ .v29-stage-note{display:none}
+ .v9-gallery-section{padding-block:clamp(52px,7vw,90px)!important}
+ .v9-section-heading{margin-bottom:25px!important}
+}
+@media(max-width:440px){
+ .v9-phone{width:min(190px,57vw)!important;max-height:390px!important}
+ .v9-stage-tab{min-height:49px!important;padding:11px 14px!important;font-size:15px!important}
+ .v9-section-heading h2{font-size:clamp(30px,9vw,43px)!important}
+ .v31-gallery-support{font-size:13px}
+}
+@media(prefers-reduced-motion:reduce){.v9-phone img,.v9-stage-tab,.curated-media img{transition:none!important;animation:none!important}}

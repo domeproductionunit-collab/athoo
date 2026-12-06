@@ -1,0 +1,57 @@
+
+/* Athoo V33: one coherent, content-sized gallery. Applied to every screenshot section. */
+.v9-gallery-section{overflow:visible!important;contain:none!important;padding-block:clamp(50px,6.4vw,88px)!important}
+.v9-gallery-section>.wrap{max-width:1200px!important}
+.v9-gallery-section .v9-section-heading{margin-bottom:clamp(22px,3vw,40px)!important}
+.v9-gallery-section .v9-gallery{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,.9fr)!important;align-items:center!important;gap:clamp(22px,4vw,56px)!important;width:100%!important;max-width:1100px!important;margin:auto!important}
+.v9-gallery-section .v9-gallery-left{display:flex!important;flex-direction:column!important;min-width:0!important;max-width:none!important;grid-column:auto!important;grid-row:auto!important;order:0!important;align-self:center!important}
+.v9-gallery-section .v9-tabs{display:grid;gap:8px!important;min-width:0}
+.v9-gallery-section .v9-stage-tab{min-height:55px!important;padding:11px 16px!important;border-radius:15px!important;font-size:clamp(15px,1.4vw,18px)!important;transform:none!important}
+.v9-gallery-section .v9-current-caption{margin-top:18px!important;min-height:0!important;padding:0!important;max-width:500px}
+.v9-gallery-section .v9-current-caption h3{font-size:clamp(23px,2.8vw,34px)!important;line-height:1.14!important;margin:10px 0!important}
+.v9-gallery-section .v9-current-caption p{margin:0!important;font-size:clamp(14px,1.2vw,16px)!important;line-height:1.6!important}
+.v9-gallery-section .v9-phone-wrap{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;align-self:center!important;min-width:0!important;width:100%!important;max-width:470px!important;gap:12px!important;margin:0 auto!important;grid-column:auto!important;grid-row:auto!important;order:0!important;position:relative!important;top:auto!important;bottom:auto!important;transform:none!important}
+.v9-gallery-section .v9-phone-scene{box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;width:100%!important;max-width:390px!important;min-height:0!important;height:auto!important;padding:16px 20px!important;margin:0 auto!important;overflow:hidden!important;position:relative!important;transform:none!important;perspective:none!important;border-radius:32px!important;background:radial-gradient(ellipse at 50% 43%,#f6e8d7 0%,#f7f2ea 52%,rgba(248,245,239,.18) 77%)!important}
+.v9-gallery-section .v9-phone{box-sizing:border-box!important;display:block!important;position:relative!important;top:auto!important;left:auto!important;right:auto!important;bottom:auto!important;transform:none!important;flex:none!important;width:clamp(195px,20vw,250px)!important;max-width:calc(100% - 16px)!important;height:auto!important;min-height:0!important;max-height:none!important;aspect-ratio:9/19!important;overflow:hidden!important;border:7px solid #292624!important;border-radius:33px!important;box-shadow:0 19px 42px rgba(30,23,18,.16)!important;background:#081524!important}
+.v9-gallery-section .v9-phone img{display:block!important;position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:fill!important;object-position:center!important;border-radius:25px!important;transform:none!important}
+.v9-gallery-section .v9-phone-controls{margin:0!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:19px!important}
+.v9-gallery-section .v29-stage-note{display:none!important}
+.v9-gallery-section .v31-gallery-support{margin:0 auto!important;width:100%!important;max-width:390px!important;box-sizing:border-box!important;padding:15px 18px!important;border-radius:18px!important}
+.v9-gallery-section .v31-gallery-support [data-v31-desc]{display:none!important}
+.v9-gallery-section .v31-gallery-support ul{grid-template-columns:1fr;gap:5px!important}
+.v9-gallery-section .v31-gallery-support li{line-height:1.4!important;font-size:13px!important}
+.v9-gallery-section .v31-gallery-support .v31-meta{margin-top:8px!important}
+/* Image/story sections are content-sized; background frames never escape their cards. */
+.curated-section .curated-inner,.v9-editorial-grid,.experience-stage{align-items:center!important}
+.curated-media,.v9-editorial-image,.hero-photo-shell{overflow:hidden!important}
+.curated-media img,.v9-editorial-image img{display:block;max-width:100%;max-height:100%;object-fit:contain}
+@media(min-width:901px){
+ #provider-walkthrough .v9-gallery-left{order:2!important;grid-column:2!important;grid-row:1!important}
+ #provider-walkthrough .v9-phone-wrap{order:1!important;grid-column:1!important;grid-row:1!important}
+}
+@media(max-width:900px){
+ .v9-gallery-section .v9-gallery{display:flex!important;flex-direction:column!important;gap:14px!important;max-width:620px!important}
+ .v9-gallery-section .v9-gallery-left{display:contents!important}
+ .v9-gallery-section .v9-tabs{order:1!important;width:100%!important}
+ .v9-gallery-section .v9-phone-wrap{order:2!important;max-width:100%!important;gap:10px!important}
+ .v9-gallery-section .v9-current-caption{order:3!important;width:100%!important;max-width:560px!important;margin:8px 0 0!important}
+ .v9-gallery-section .v9-phone-scene{max-width:330px!important;padding:10px 14px!important}
+ .v9-gallery-section .v9-phone{width:min(222px,54vw)!important}
+ .v9-gallery-section .v31-gallery-support{max-width:500px!important}
+ .v9-gallery-section .v9-story-grid{margin-top:25px!important}
+ .v9-gallery-section .v9-stage-tab{min-height:50px!important}
+}
+@media(max-width:600px){
+ .v9-gallery-section{padding-block:45px!important}
+ .v9-gallery-section .v9-gallery{gap:11px!important}
+ .v9-gallery-section .v9-phone-scene{max-width:285px!important;padding:8px!important}
+ .v9-gallery-section .v9-phone{width:min(196px,54vw)!important;border-width:6px!important;border-radius:29px!important}
+ .v9-gallery-section .v9-phone img{border-radius:22px!important}
+ .v9-gallery-section .v31-gallery-support{padding:12px 14px!important}
+ .v9-gallery-section .v31-gallery-support .v31-meta{display:none}
+ .v9-gallery-section .v9-stage-tab{font-size:15px!important;min-height:49px!important}
+ .v9-gallery-section .v9-story-grid{display:none!important}
+ .v9-gallery-section .v9-current-caption h3{font-size:24px!important}
+ .v9-gallery-section .v9-current-caption p{font-size:14px!important}
+}
+@media(prefers-reduced-motion:reduce){.v9-gallery-section *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}

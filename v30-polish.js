@@ -1,0 +1,1 @@
+(()=>{'use strict';document.documentElement.classList.add('js');window.addEventListener('DOMContentLoaded',()=>{document.body.classList.add('v30-ready')},{once:true});})();

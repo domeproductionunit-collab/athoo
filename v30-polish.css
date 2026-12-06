@@ -1,0 +1,20 @@
+
+/* V30 — logo replacement and remaining lightweight polish */
+:root{--v30-ease:cubic-bezier(.22,1,.36,1)}
+.brand img,.footer-brand img{image-rendering:auto}
+.screen-top img{height:22px!important;width:auto;max-width:150px;object-fit:contain}
+@media(min-width:1200px){.brand img{height:56px}.footer-brand img{height:80px}}
+/* Soft page-enter feel */
+@media(prefers-reduced-motion:no-preference){
+ body.v30-ready main{animation:v30-page-in .55s var(--v30-ease) both}
+ @keyframes v30-page-in{from{opacity:.01;transform:translateY(6px)}to{opacity:1;transform:none}}
+ .premium-service-card,.feature-card,.roadmap-card,.service-detail,.v9-mini-story,.curated-media img,.editorial-photo-interlude,.waitlist-panel{transition:transform .38s var(--v30-ease),box-shadow .38s ease,border-color .3s ease}
+ .premium-service-card:hover,.feature-card:hover,.roadmap-card:hover,.service-detail:hover{transform:translateY(-6px);box-shadow:0 18px 36px rgba(10,49,74,.12)}
+ .curated-media:hover img{transform:scale(1.018)}
+ .v9-phone-scene:hover{transform:translateY(-4px) scale(1.01)}
+ .v9-mini-story:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(10,49,74,.08)}
+ .desktop-nav>a,.nav-more>button,.footer-group a,.athoo-contact-socials a,.btn,.header-cta{transition:transform .25s var(--v30-ease),color .22s ease,background-color .22s ease,box-shadow .25s ease}
+ .btn:hover,.header-cta:hover{box-shadow:0 12px 30px rgba(10,49,74,.12)}
+
+}
+@media(prefers-reduced-motion:reduce){body.v30-ready main,.wrap .services-full-grid > *,.wrap .feature-grid > *,.wrap .roadmap-grid > *{animation:none!important;opacity:1!important;transform:none!important}}

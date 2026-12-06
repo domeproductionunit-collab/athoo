@@ -1,0 +1,39 @@
+/* V29 — lightweight art direction and product storytelling. No continuous animation loops. */
+:root{--v29-ease:cubic-bezier(.22,1,.36,1)}
+/* Restrained heading motion: existing word spans; only when intersecting. */
+@media(prefers-reduced-motion:no-preference){
+ main .v9-section-heading h2.athoo-word-title .athoo-word,main .section-intro h2.athoo-word-title .athoo-word{transition:transform .7s var(--v29-ease),opacity .65s ease!important;transition-delay:calc(min(var(--word-i,0),10)*35ms)!important}
+ .v29-story-reveal{opacity:0;transform:translateY(17px);transition:opacity .65s ease,transform .72s var(--v29-ease)}
+ .v29-story-reveal.v29-in{opacity:1;transform:none}
+ .v29-caption-change{animation:v29-caption-in .42s var(--v29-ease) both}
+ @keyframes v29-caption-in{from{opacity:.45;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+ .v9-gallery-section .v9-phone-scene{transition:transform .65s var(--v29-ease)}
+ .v9-gallery-section:nth-of-type(even) .v9-phone-scene{transform:translateY(0)}
+ .v29-stage-note{transition:opacity .25s ease,transform .4s var(--v29-ease)}
+ .v29-stage-note.v29-change{opacity:.35;transform:translateY(4px)}
+}
+/* App galleries feel authored rather than uniformly gridded. Content remains in DOM and readable. */
+.v9-gallery-section .v9-gallery{position:relative}
+.v9-gallery-section .v9-gallery-left{position:relative;z-index:1}
+.v9-gallery-section .v9-phone-wrap{position:relative}
+.v29-stage-note{max-width:330px;min-width:0;display:flex;align-items:center;gap:10px;margin:12px auto 0;padding:11px 14px;border:1px solid rgba(112,91,70,.15);border-radius:14px;background:rgba(255,255,255,.56);color:#4c4945;font-size:12px;line-height:1.5;box-shadow:0 8px 22px rgba(34,27,20,.035)}
+.v29-stage-note:before{content:'✦';flex:none;color:#c47b35;font-size:15px}
+.v29-stage-note strong{font-weight:750;color:#2a2927}
+.v9-gallery-section:nth-of-type(even){background-image:radial-gradient(ellipse at 16% 33%,rgba(249,207,159,.12),transparent 48%)}
+.v9-gallery-section:nth-of-type(odd){background-image:radial-gradient(ellipse at 86% 26%,rgba(118,170,208,.08),transparent 52%)}
+/* Side-by-side sections: better proportional hierarchy, no artificial height */
+.v9-gallery-section .v9-story-grid{max-width:1080px;margin-inline:auto}
+.v9-gallery-section .v9-current-caption{padding-top:clamp(17px,2.4vw,28px)}
+.v9-gallery-section .v9-current-caption h3{line-height:1.12;letter-spacing:-.025em}
+.v9-gallery-section .v9-phone-scene:after{pointer-events:none}
+/* Editorial storytelling rhythm on larger screens. */
+@media(min-width:1050px){
+ #provider-walkthrough .v9-gallery{grid-template-columns:minmax(310px,.87fr) minmax(0,1fr)!important}
+ #provider-walkthrough .v9-gallery-left{grid-column:2;grid-row:1}
+ #provider-walkthrough .v9-phone-wrap{grid-column:1;grid-row:1}
+ #provider-walkthrough .v9-section-heading{text-align:right;max-width:780px;margin-left:auto}
+ .v9-gallery-section .v9-phone-scene{width:min(100%,500px)!important}
+}
+@media(max-width:900px){.v29-stage-note{max-width:300px}.v9-gallery-section .v9-current-caption{padding-top:18px}}
+@media(max-width:600px){.v29-stage-note{width:min(90%,305px);font-size:11px;padding:9px 11px}.v9-gallery-section .v9-gallery{gap:16px!important}}
+@media(prefers-reduced-motion:reduce){.v29-story-reveal,.v29-caption-change,.v29-stage-note{animation:none!important;transition:none!important;opacity:1!important;transform:none!important}}
